@@ -1,0 +1,21 @@
+:root {
+  font-family: 'Inter', 'Avenir Next', 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #2f4740;
+  background-color: #f2f7f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: radial-gradient(circle at top, #f8fcfb 0%, #f2f7f5 50%, #edf4f1 100%);
+}
